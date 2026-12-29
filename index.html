@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sergey Korzhakov — Senior Video Editor &amp; AI Video Director</title>
+  <meta name="description" content="Senior Video Editor &amp; AI Video Director. 8+ years of commercial editing, Blender 5.3 + AI hybrid production, camera tracking, and automated video pipelines.">
+  <meta property="og:title" content="Sergey Korzhakov — Senior Video Editor &amp; AI Video Director">
+  <meta property="og:description" content="Commercial AI video, Blender 5.3 rigs &amp; camera tracking, and automated production pipelines. Same-day turnaround for short-form cuts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sergeykorzhakov.pages.dev/">
+  <meta property="og:image" content="https://sergeykorzhakov.pages.dev/assets/media/hero-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sergey Korzhakov — Senior Video Editor &amp; AI Video Director">
+  <meta name="twitter:description" content="Commercial AI video, Blender 5.3 rigs &amp; camera tracking, and automated production pipelines.">
+  <meta name="twitter:image" content="https://sergeykorzhakov.pages.dev/assets/media/hero-poster.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" id="brandLink" aria-label="Sergey Korzhakov Home">
+        <span data-i18n="brandName">Sergey Korzhakov</span>
+        <span class="brand-role" data-i18n="brandRole">Senior Video Editor &amp; AI Video Director</span>
+      </a>
+
+      <nav class="main-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#control" data-i18n="navControl">Before / After</a>
+        <a href="#pipelines" data-i18n="navPipelines">Pipelines</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" id="langSwitch" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <a class="btn btn-secondary btn-compact" href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Section shortcuts">
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#control" data-i18n="navControl">Before / After</a>
+      <a href="#pipelines" data-i18n="navPipelines">Pipelines</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-label="Showreel Hero">
+      <div class="hero-media">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/media/hero-poster.jpg"
+        >
+          <source src="assets/media/hero-loop.mp4" type="video/mp4">
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1 class="hero-title" data-i18n="heroTitle">Sergey Korzhakov</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Senior Video Editor &amp; AI Video Director. 3D-controlled visuals, commercial cuts, and automated production pipelines built for tight deadlines.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="openShowreelBtn">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M4 2.5v11l9.5-5.5L4 2.5z"/>
+              </svg>
+              <span data-i18n="ctaShowreel">Watch Full Showreel</span>
+            </button>
+            <a
+              class="btn btn-secondary"
+              id="heroCvBtn"
+              href="assets/cv/Sergey_Korzhakov_CV_EN.pdf"
+              download="Sergey_Korzhakov_CV_EN.pdf"
+            >
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M8 2.5v8m0 0L4.8 7.3M8 10.5l3.2-3.2M2.5 13h11"/>
+              </svg>
+              <span data-i18n="ctaCv">Download CV (PDF)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-telemetry">
+          <span class="hero-tc mono" id="heroTimecode">TC 00:00:00:00</span>
+          <button type="button" class="hero-playback-btn mono" id="toggleHeroPlay" aria-label="Pause background loop">
+            <span id="heroPlayState" data-i18n="heroPause">Pause loop</span>
+          </button>
+          <span class="hero-shot-name" id="heroShotLabel">Rybak / Blender 3D Rig to Photoreal AI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="workHeading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="workHeading" data-i18n="workTitle">Selected Work</h2>
+          <p class="section-sub" data-i18n="workSub">
+            Hover featured cuts on desktop for a silent preview, or tap any project to play the full master with breakdown.
+          </p>
+        </div>
+
+        <div class="work-grid-primary" id="workPrimary"></div>
+        <div class="work-grid-secondary" id="workSecondary"></div>
+
+        <div class="extra-work">
+          <h3 class="extra-work-title" data-i18n="extraTitle">Additional Commercial Formats</h3>
+          <div class="extra-list" id="workExtra"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="control" aria-labelledby="controlHeading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="controlHeading" data-i18n="controlTitle">Engineering &amp; Control</h2>
+          <p class="section-sub" data-i18n="controlSub">
+            Drag the divider to inspect how 3D rigs, camera tracking, and Blender blocking govern every AI pass.
+          </p>
+        </div>
+
+        <div class="compare-tabs" role="tablist" id="compareTabs" aria-label="Before and after comparisons"></div>
+
+        <div class="compare-shell is-square" id="compareShell">
+          <div class="compare-stage is-square" id="compareStage" style="--pos: 50%;">
+            <img class="compare-img" id="compareAfterImg" src="assets/compare/rybak-after.jpg" alt="Photoreal AI Output">
+            <div class="compare-before-layer" id="compareBeforeLayer">
+              <img class="compare-img" id="compareBeforeImg" src="assets/compare/rybak-before.jpg" alt="Blender 3D Rig">
+            </div>
+            <div class="compare-divider" aria-hidden="true"></div>
+            <div class="compare-handle" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 6l-4 4 4 4M13 6l4 4-4 4"/>
+              </svg>
+            </div>
+            <span class="compare-tag compare-tag-left mono" id="compareLeftTag">Blender 3D Rig</span>
+            <span class="compare-tag compare-tag-right mono" id="compareRightTag">Photoreal AI Output</span>
+            <input
+              type="range"
+              min="2"
+              max="98"
+              value="50"
+              class="compare-range"
+              id="compareRange"
+              aria-label="Compare before and after"
+            >
+          </div>
+
+          <aside class="compare-details" id="compareDetails"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pipelines" aria-labelledby="pipelinesHeading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="pipelinesHeading" data-i18n="pipelinesTitle">Automated Production Pipelines</h2>
+          <p class="section-sub" data-i18n="pipelinesSub">
+            Built for high-volume output on one workstation with Python, FFmpeg, local ComfyUI, and automated QA gates.
+          </p>
+        </div>
+
+        <table class="pipeline-table">
+          <thead>
+            <tr>
+              <th data-i18n="colSystem">System</th>
+              <th data-i18n="colScope">Workflow</th>
+              <th data-i18n="colOutput">Verified Output</th>
+              <th data-i18n="colStack">Stack</th>
+            </tr>
+          </thead>
+          <tbody id="pipelineRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="aboutHeading" data-i18n="aboutTitle">Background &amp; Stack</h2>
+          <p class="section-sub" data-i18n="aboutSub">
+            8+ years of video editing, 2+ years in AI production, and 8+ years in commercial marketplace leadership.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-bio" data-i18n="aboutBio"></p>
+            <div class="timeline-groups" id="timelineGroups"></div>
+          </div>
+
+          <div class="stack-column">
+            <div class="stack-group">
+              <h3 data-i18n="stack1Title">Editing, Motion &amp; 3D</h3>
+              <p data-i18n="stack1Body">Premiere Pro, After Effects, DaVinci Resolve, CapCut, Blender 5.3 (Python API, IK rigging, camera tracking, MCP), Figma, Illustrator</p>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="stack2Title">AI Video, Image &amp; Audio</h3>
+              <p data-i18n="stack2Body">Kling, Seedance, Veo, Higgsfield, Nano Banana, ComfyUI (FLUX, Z-Image-Turbo), ElevenLabs, Suno, Whisper ASR, Demucs, loudness mastering (−14 LUFS)</p>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="stack3Title">Automation &amp; Engineering</h3>
+              <p data-i18n="stack3Body">Claude Code (skills, sub-agents, MCP), Python, FFmpeg, automated QA gates, Git</p>
+            </div>
+            <div class="stack-group">
+              <h3 data-i18n="eduTitle">Education</h3>
+              <p data-i18n="eduBody"></p>
+            </div>
+
+            <div class="work-terms">
+              <h3 data-i18n="termsTitle">Fast Response, Volume &amp; Deadlines</h3>
+              <p data-i18n="termsBody1"></p>
+              <p data-i18n="termsBody2"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contactHeading">
+      <div class="container contact-box">
+        <div>
+          <h2 class="contact-title" id="contactHeading" data-i18n="contactTitle">Ready for urgent cuts and high-volume production.</h2>
+          <p class="contact-lead" data-i18n="contactLead">
+            Direct contact, quick turnaround, and zero hand-holding. Open to full-time remote roles, agency retainers, and commercial production contracts.
+          </p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:korzhakovsergeywork@gmail.com">korzhakovsergeywork@gmail.com</a>
+            <button type="button" class="btn btn-secondary btn-compact" id="copyEmailBtn" data-i18n="copyEmail">Copy email</button>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a
+            class="btn btn-primary"
+            href="https://t.me/SergeySergeevichBusiness"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="ctaTelegram"
+          >Message on Telegram</a>
+
+          <div class="social-row">
+            <a href="https://www.youtube.com/@sergeykorzhakov-ai" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.linkedin.com/in/sergeykorzhakov-ai/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/masterCreator62/ai-media-pipelines" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a id="footerCvLink" href="assets/cv/Sergey_Korzhakov_CV_EN.pdf" download="Sergey_Korzhakov_CV_EN.pdf" data-i18n="footerCv">Resume PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© 2026 Sergey Korzhakov</span>
+      <span class="mono" data-i18n="footerLoc">Minsk (UTC+3) / Remote Worldwide / US East Overlap</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog" id="modalDialog">
+      <div class="modal-bar">
+        <h3 class="modal-title" id="modalTitle">Showreel 2026</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" data-i18n="modalClose">Close (Esc)</button>
+      </div>
+      <div class="modal-video-wrap">
+        <video id="modalVideo" class="modal-video" controls playsinline preload="metadata"></video>
+      </div>
+      <dl class="modal-meta" id="modalMeta"></dl>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
