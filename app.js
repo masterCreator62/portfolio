@@ -13,14 +13,16 @@
       navControl: "Before / After",
       navPipelines: "Pipelines",
       navAbout: "About",
+      navCooperation: "Cooperation",
       navContact: "Contact",
+      availabilityStatus: "Available for immediate start · Minsk (UTC+3) · Direct reply < 2h",
       heroTitle: "Sergey Korzhakov",
       heroLead:
         "Senior Video Editor & AI Video Director. 3D-controlled visuals, commercial cuts, and automated production pipelines built for tight deadlines.",
-      ctaShowreel: "Watch Full Showreel (43s)",
+      ctaShowreel: "Watch Full Showreel (39s)",
       ctaCv: "Download CV (PDF)",
-      heroPause: "Pause loop",
-      heroPlay: "Play loop",
+      heroPause: "❚❚ Pause",
+      heroPlay: "▶ Play",
       heroPauseAria: "Pause background loop",
       heroPlayAria: "Play background loop",
       workTitle: "Selected Work",
@@ -54,22 +56,43 @@
       eduTitle: "Education",
       eduBody:
         "Moscow Power Engineering Institute (MPEI), Electrical Technology Engineer (Honours, 2014). Russian New University (RosNOU), Finance & Credit (Honours, 2019).",
-      termsTitle: "Fast Response, Volume & Deadlines",
-      termsBody1:
-        "Fast communication in Telegram and email. Built for high-volume production (45–60 short-form videos/month, scalable with custom automation) and tight schedules: first commercial 15s cut delivered same day, revision rounds within an hour.",
-      termsBody2:
-        "Based in Minsk (UTC+3), remote worldwide. Comfortable overlapping with EU, MENA, and US East Coast hours until 01:00 UTC+3. Async-first communication in English; live project calls supported.",
+      coopTitle: "Working Together",
+      coopSub:
+        "Clear engagement formats for studios, agencies, and product teams — built for speed and predictable delivery.",
       contactTitle: "Ready for urgent cuts and high-volume production.",
       contactLead:
-        "Direct contact, quick turnaround, and zero hand-holding. Open to full-time remote roles, agency retainers, and commercial production contracts.",
+        "Direct contact, fast turnaround, and autonomous execution. Open to full-time remote roles, agency retainers, and commercial production contracts.",
+      copyTg: "Copy @",
+      copiedTg: "Copied @",
       copyEmail: "Copy email",
       copiedEmail: "Copied",
+      copiedTgLive: "Telegram handle copied to clipboard",
+      copiedEmailLive: "Email address copied to clipboard",
       ctaTelegram: "Message on Telegram",
-      footerCv: "Resume PDF",
+      cvEnLink: "CV (EN)",
+      cvRuLink: "CV (RU)",
+      billingTitle: "Contracting & Billing",
+      billingBody:
+        "Entity: Independent Contractor / Registered Sole Proprietor (Sergey Korzhakov) · Direct contract, NDA & full commercial IP transfer · Billing: international invoicing & flexible cross-border payouts (USD / EUR) · Full legal & billing details issued upon booking.",
+      briefTitle: "Quick Brief",
+      briefSub:
+        "Select a format, add 1–2 lines about your task, and launch a pre-filled message.",
+      chipFulltime: "Full-Time Role",
+      chipRetainer: "Monthly Retainer",
+      chipProject: "Single Project",
+      briefLabel: "Task summary",
+      briefPlaceholder: "Role, volume, deadline, or reference link...",
+      briefSendTg: "Send via Telegram",
+      briefSendMail: "Open Email Draft",
+      briefPrefix: "Hi Sergey! Interested in:",
+      briefSubjectPrefix: "Portfolio inquiry —",
       footerCopy: "© 2026 Sergey Korzhakov",
       footerLoc: "Minsk (UTC+3) / Remote Worldwide / US East Overlap",
+      footerTop: "↑ Top",
       modalClose: "Close (Esc)",
-      showreelTitle: "AI Video & 3D Hybrid Showreel 2026 (43s)",
+      ariaPrevCase: "Previous case",
+      ariaNextCase: "Next case",
+      showreelTitle: "AI Video & 3D Hybrid Showreel 2026 (39s)",
       metaTask: "Task",
       metaPipeline: "Pipeline",
       metaRole: "Role",
@@ -98,14 +121,16 @@
       navControl: "До / После",
       navPipelines: "Пайплайны",
       navAbout: "Опыт и стек",
+      navCooperation: "Условия",
       navContact: "Связаться",
+      availabilityStatus: "Готов приступить в ближайшее время · Минск (UTC+3) · Ответ < 2 ч",
       heroTitle: "Сергей Коржаков",
       heroLead:
         "Видеомонтажёр (Senior, 8+ лет) и AI Video Director. Управляемая 3D+AI графика, коммерческий монтаж и автоматизированное производство под сжатые сроки.",
-      ctaShowreel: "Смотреть полный шоурил (43 с)",
+      ctaShowreel: "Смотреть полный шоурил (39 с)",
       ctaCv: "Скачать резюме (PDF)",
-      heroPause: "Пауза",
-      heroPlay: "Воспроизвести",
+      heroPause: "❚❚ Пауза",
+      heroPlay: "▶ Старт",
       heroPauseAria: "Поставить фоновый ролик на паузу",
       heroPlayAria: "Запустить фоновый ролик",
       workTitle: "Избранные работы",
@@ -120,7 +145,7 @@
         "Потоковый выпуск роликов на одной рабочей станции: Python, FFmpeg, локальный ComfyUI и автоматический контроль качества.",
       colSystem: "Система",
       colScope: "Процесс",
-      colOutput: "Подтверждённый объём",
+      colOutput: "Подтверждённый результат",
       colStack: "Стек",
       aboutTitle: "Опыт и инструменты",
       aboutSub:
@@ -139,22 +164,43 @@
       eduTitle: "Образование",
       eduBody:
         "МЭИ (ТУ), инженер-электротехнолог (красный диплом, 2014). РосНОУ, «Финансы и кредит» (красный диплом, 2019).",
-      termsTitle: "Быстрая связь, объёмы и сроки",
-      termsBody1:
-        "Отвечаю оперативно в Telegram и по почте. Готов к большим объёмам (45–60 коротких роликов в месяц и выше с автоматизацией) и жёстким дедлайнам: первая сборка коммерческого 15-секундного ролика в день обращения, круг правок в течение часа.",
-      termsBody2:
-        "Минск (UTC+3) — удалённо по всему миру (ИП РФ). Удобно перекрываю график РФ, Европы, MENA и Восточного побережья США до 01:00 по Минску. Рабочая переписка на английском, участие в проектных созвонах.",
+      coopTitle: "Форматы сотрудничества",
+      coopSub:
+        "Понятные условия для студий, агентств и брендов — скорость, стабильный поток и прозрачный процесс.",
       contactTitle: "Готов к срочному монтажу и большим объёмам.",
       contactLead:
         "Прямая связь без посредников, быстрый запуск и предсказуемый результат. Открыт к постоянной удалённой работе, абонементам и проектам.",
+      copyTg: "Скопировать @",
+      copiedTg: "Скопировано @",
       copyEmail: "Скопировать email",
       copiedEmail: "Скопировано",
+      copiedTgLive: "Ник Telegram скопирован в буфер обмена",
+      copiedEmailLive: "Адрес почты скопирован в буфер обмена",
       ctaTelegram: "Написать в Telegram",
-      footerCv: "Резюме PDF",
+      cvEnLink: "CV (EN)",
+      cvRuLink: "Резюме (RU)",
+      billingTitle: "Оформление и реквизиты",
+      billingBody:
+        "Статус: ИП Коржаков Сергей Сергеевич (РФ, НПД) · Официальный договор, NDA, передача прав, чеки и акты · Оплата: безналичный расчёт (РФ) и международные переводы (USD / EUR) · Полные реквизиты для договора (ИНН/счёт) — по запросу в Telegram или на почту.",
+      briefTitle: "Быстрый запрос",
+      briefSub:
+        "Выберите формат, напишите 1–2 строки о задаче — откроется готовое сообщение без лишних форм.",
+      chipFulltime: "Постоянная работа",
+      chipRetainer: "Абонемент",
+      chipProject: "Разовый проект",
+      briefLabel: "Описание задачи",
+      briefPlaceholder: "Вакансия или задача, объём, дедлайн, ссылка на референс...",
+      briefSendTg: "Отправить в Telegram",
+      briefSendMail: "Открыть письмо",
+      briefPrefix: "Сергей, здравствуйте! Формат:",
+      briefSubjectPrefix: "Запрос с портфолио —",
       footerCopy: "© 2026 Сергей Коржаков",
       footerLoc: "Минск (UTC+3) / Удалённо по миру / Перекрытие США",
+      footerTop: "↑ Наверх",
       modalClose: "Закрыть (Esc)",
-      showreelTitle: "Шоурил 2026 — AI-видео и 3D-гибрид (43 с)",
+      ariaPrevCase: "Предыдущий кейс",
+      ariaNextCase: "Следующий кейс",
+      showreelTitle: "Шоурил 2026 — AI-видео и 3D-гибрид (39 с)",
       metaTask: "Задача",
       metaPipeline: "Пайплайн",
       metaRole: "Роль",
@@ -290,14 +336,14 @@
         task: "Собрать 20-секундный коммерческий ролик с нуля с цельным светом, чистой упаковкой и мобильными титрами.",
         pipeline: "Раскадровка → стоп-кадры Nano Banana → тесты 480p → финал Kling 1080p → своя музыка, −14 LUFS, EN и RU.",
         role: "Режиссура, сценарий, генерация, монтаж, титры, сведение",
-        turnaround: "В тот же день"
+        turnaround: "В тот же день (2–4 ч)"
       }
     },
     {
       id: "pipelines-case",
       tier: "secondary",
       format: "16:9",
-      duration: "00:10",
+      duration: "00:07",
       poster: "assets/media/case-05-poster.jpg",
       preview: "assets/media/case-05-prev.mp4",
       full: "assets/media/case-05-full.mp4",
@@ -328,7 +374,6 @@
       format: "16:9",
       duration: "00:30",
       poster: "assets/media/case-01-poster.jpg",
-      preview: "assets/media/case-01-prev.mp4",
       full: "assets/media/case-01-full.mp4",
       en: {
         title: "NINE LIVES",
@@ -346,7 +391,7 @@
         desc: "Оригинальный 3D-кот-диджей с IK-ригом и аудиореактивным эквалайзером в Blender 5.3, доведённый через Seedance 2.5.",
         stack: "Z-Image-Turbo / TRELLIS.2 / Blender 5.3 / Seedance 2.5",
         task: "Удержать образ оригинального персонажа, свет и геометрию сцены на всех планах 30-секундного ролика.",
-        pipeline: "Концепт ComfyUI → 3D-меш TRELLIS.2 → IK-риг и эквалайзер от трека в Blender 5.3 → Seedance 2.5 + 9 с разбор.",
+        pipeline: "Концепт ComfyUI → 3D-меш TRELLIS.2 → IK-риг и эквалайзер от трека в Blender 5.3 → Seedance 2.5 + 9-секундный разбор.",
         role: "Концепт, 3D-риг, AI-финиш, монтаж, звук",
         turnaround: "2 дня"
       }
@@ -388,7 +433,7 @@
       full: "assets/media/case-07-full.mp4",
       en: {
         title: "Nika — Bilingual AI Presenter",
-        category: "Lip-Sync Avatar (EN / RU)",
+        category: "Lip-Sync Avatar (EN / RU, 15s)",
         desc: "Consistent recurring presenter speaking naturally in both Russian and English with matched lip-sync.",
         stack: "Character Sheet / ElevenLabs / Lip-Sync Pipeline",
         task: "Create a brand-safe recurring virtual presenter capable of delivering bilingual scripts cleanly.",
@@ -398,7 +443,7 @@
       },
       ru: {
         title: "Ника — двуязычная AI-ведущая",
-        category: "Липсинк RU / EN",
+        category: "Липсинк RU / EN (15 с)",
         desc: "Единый образ постоянной ведущей с чистым липсинком на русском и английском языках.",
         stack: "Лист персонажа / ElevenLabs / Lip-Sync",
         task: "Создать стабильного виртуального ведущего для регулярных выпусков на двух языках.",
@@ -502,7 +547,7 @@
           ["3D-блокинг", "TRELLIS.2 меш + IK-риг в Blender 5.3"],
           ["Аудио-синхрон", "Эквалайзер управляется реальным треком"],
           ["AI-финиш", "Seedance 2.5 video_edit поверх 3D-геометрии"],
-          ["Стабильность", "Сохранён логотип, поза и камера на всех 30 с"]
+          ["Стабильность", "Сохранены логотип, поза и камера на всех 30 с"]
         ]
       }
     }
@@ -530,8 +575,8 @@
       },
       {
         name: "Pre-Delivery QA System",
-        scope: "Automated loudness (−14 LUFS / −1 dBTP), mobile safe-area overlay, contact sheets, and ASR re-check before shipping",
-        output: "Automated pre-delivery QA gates (loudness, safe zones, ASR sync, frame check)",
+        scope: "Automated loudness (−14 LUFS / −2.0 dBTP), mobile safe-area overlay, contact sheets, and ASR re-check before shipping",
+        output: "−14 LUFS / −2.0 dBTP verified in final .mp4; 0 safe-zone & watermark leaks",
         stack: "FFmpeg / Whisper / Python QA scripts"
       }
     ],
@@ -556,8 +601,8 @@
       },
       {
         name: "Система авто-QA",
-        scope: "Автопроверка громкости (−14 LUFS / −1 dBTP), безопасных зон титров, листов кадров и повторного распознавания речи",
-        output: "Автоматические QA-проверки до сдачи (громкость, безопасные зоны, ASR-синхрон, покадровый контроль)",
+        scope: "Автопроверка громкости (−14 LUFS / −2,0 dBTP), безопасных зон титров, листов кадров и повторного распознавания речи",
+        output: "−14 LUFS / −2,0 dBTP в готовом .mp4; 0 брака по титрам и правам",
         stack: "FFmpeg / Whisper / Python-скрипты QA"
       }
     ]
@@ -638,6 +683,88 @@
     ]
   };
 
+  const COOP_FORMATS = {
+    en: [
+      {
+        index: "01",
+        tag: "Immediate start",
+        title: "Full-Time Remote",
+        points: [
+          "Senior Video Editor / AI Video Director role in product teams, agencies, or studios.",
+          "Built for high-volume sprints, tight launch schedules, and reliable delivery under pressure.",
+          "Time-zone overlap with RU, EU, MENA, and US East Coast until 01:00 UTC+3."
+        ]
+      },
+      {
+        index: "02",
+        tag: "45–60 cuts / mo",
+        title: "Agency Retainer",
+        points: [
+          "Steady monthly output of 45–60 short-form commercial videos (higher with automation).",
+          "First cut of a 15s commercial reel delivered same day (from 2h after assets).",
+          "Fast revision rounds within 1 hour, async-first in English or Russian."
+        ]
+      },
+      {
+        index: "03",
+        tag: "End-to-end",
+        title: "Commercial & Pipeline Build",
+        points: [
+          "Turnkey 3D+AI commercial videos (Blender 5.3 + AI motion + −14 LUFS broadcast mix).",
+          "Custom Python / FFmpeg / ComfyUI video production pipelines built for your channel.",
+          "Full commercial IP transfer, source files, and automated pre-delivery QA gates."
+        ]
+      }
+    ],
+    ru: [
+      {
+        index: "01",
+        tag: "Быстрый старт",
+        title: "Постоянная работа (удалённо)",
+        points: [
+          "Роль Senior Video Editor / AI Video Director в студии, агентстве или продукте.",
+          "Готов к быстрому выходу, высоким объёмам и жёстким срокам запусков без потери качества.",
+          "Перекрытие графиков РФ, ЕС, ОАЭ и Восточного побережья США до 01:00 UTC+3."
+        ]
+      },
+      {
+        index: "02",
+        tag: "45–60 роликов / мес",
+        title: "Абонемент для агентств и брендов",
+        points: [
+          "Стабильный поток 45–60 коротких роликов в месяц и выше с автоматизацией.",
+          "Первая версия 15-секундного коммерческого ролика в день обращения (от 2 ч после исходников).",
+          "Круг правок в течение 1 часа, прямая оперативная связь в Telegram."
+        ]
+      },
+      {
+        index: "03",
+        tag: "Под ключ",
+        title: "Проектный продакшен и пайплайны",
+        points: [
+          "Рекламные 3D+AI ролики под ключ (Blender 5.3 + AI + сведение звука −14 LUFS).",
+          "Сборка автоматического видеопайплайна на Python / FFmpeg / ComfyUI под ваш бренд.",
+          "Официальный договор ИП, NDA, передача прав, исходники и авто-QA перед сдачей."
+        ]
+      }
+    ]
+  };
+
+  const PROCESS_STEPS = {
+    en: [
+      ["01", "Brief & Refs"],
+      ["02", "Same-Day Cut / 480p Motion Draft"],
+      ["03", "1h Revision Rounds"],
+      ["04", "Master −14 LUFS + Sources"]
+    ],
+    ru: [
+      ["01", "Бриф и референсы"],
+      ["02", "Сборка в тот же день / 480p-драфт"],
+      ["03", "Круг правок до 1 ч"],
+      ["04", "Мастер −14 LUFS + исходники"]
+    ]
+  };
+
   function detectInitialLang() {
     try {
       const params = new URLSearchParams(window.location.search);
@@ -650,7 +777,9 @@
   }
 
   let currentLang = detectInitialLang();
-  let currentCompareId = "rybak";
+  let currentCompareId = "spb";
+  let currentBriefFormat = "fulltime";
+  let activeCaseIndex = -1;
   let lastFocusedEl = null;
   let heroWasPlayingBeforeModal = false;
   let rafId = null;
@@ -664,7 +793,6 @@
   const toggleHeroPlay = document.getElementById("toggleHeroPlay");
   const heroPlayState = document.getElementById("heroPlayState");
   const heroCvBtn = document.getElementById("heroCvBtn");
-  const footerCvLink = document.getElementById("footerCvLink");
 
   const primaryNav = document.getElementById("primaryNav");
   const langSwitch = document.getElementById("langSwitch");
@@ -684,15 +812,27 @@
 
   const pipelineRows = document.getElementById("pipelineRows");
   const timelineGroups = document.getElementById("timelineGroups");
+  const coopGrid = document.getElementById("coopGrid");
+  const processStrip = document.getElementById("processStrip");
 
   const videoModal = document.getElementById("videoModal");
   const modalDialog = document.getElementById("modalDialog");
   const modalTitle = document.getElementById("modalTitle");
   const modalVideo = document.getElementById("modalVideo");
   const modalMeta = document.getElementById("modalMeta");
+  const modalNav = document.getElementById("modalNav");
+  const modalPrevBtn = document.getElementById("modalPrevBtn");
+  const modalNextBtn = document.getElementById("modalNextBtn");
+  const modalCounter = document.getElementById("modalCounter");
   const closeModalBtn = document.getElementById("closeModalBtn");
   const openShowreelBtn = document.getElementById("openShowreelBtn");
+  const copyTgBtn = document.getElementById("copyTgBtn");
   const copyEmailBtn = document.getElementById("copyEmailBtn");
+  const copyLiveStatus = document.getElementById("copyLiveStatus");
+  const briefChips = document.getElementById("briefChips");
+  const briefInput = document.getElementById("briefInput");
+  const briefTgLink = document.getElementById("briefTgLink");
+  const briefMailLink = document.getElementById("briefMailLink");
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -891,17 +1031,41 @@
     });
   }
 
+  function updateCompareTags(posVal) {
+    const pos = Number(posVal);
+    if (compareLeftTag) compareLeftTag.classList.toggle("is-hidden", pos < 18);
+    if (compareRightTag) compareRightTag.classList.toggle("is-hidden", pos > 82);
+  }
+
+  function selectCompareTab(id, shouldFocus) {
+    currentCompareId = id;
+    compareTabs.querySelectorAll(".compare-tab").forEach((btn) => {
+      const active = btn.dataset.compareId === id;
+      btn.setAttribute("aria-selected", String(active));
+      btn.tabIndex = active ? 0 : -1;
+      if (active && shouldFocus) btn.focus();
+    });
+    renderCompareStage();
+  }
+
   function renderCompareTabs() {
     compareTabs.replaceChildren();
-    COMPARISONS.forEach((comp) => {
+    COMPARISONS.forEach((comp, idx) => {
+      const active = comp.id === currentCompareId;
       const btn = el("button", "compare-tab", comp[currentLang].tab);
       btn.type = "button";
       btn.role = "tab";
-      btn.setAttribute("aria-selected", String(comp.id === currentCompareId));
-      btn.addEventListener("click", () => {
-        currentCompareId = comp.id;
-        renderCompareTabs();
-        renderCompareStage();
+      btn.dataset.compareId = comp.id;
+      btn.setAttribute("aria-selected", String(active));
+      btn.tabIndex = active ? 0 : -1;
+      btn.addEventListener("click", () => selectCompareTab(comp.id, false));
+      btn.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          const delta = e.key === "ArrowRight" ? 1 : -1;
+          const next = COMPARISONS[(idx + delta + COMPARISONS.length) % COMPARISONS.length];
+          selectCompareTab(next.id, true);
+        }
       });
       compareTabs.appendChild(btn);
     });
@@ -922,6 +1086,7 @@
 
     compareStage.style.setProperty("--pos", "50%");
     compareRange.value = "50";
+    updateCompareTags(50);
 
     compareDetails.replaceChildren();
     compareDetails.appendChild(el("h3", "", copy.title));
@@ -970,6 +1135,53 @@
     });
   }
 
+  function renderCooperation() {
+    if (coopGrid) {
+      coopGrid.replaceChildren();
+      COOP_FORMATS[currentLang].forEach((fmt) => {
+        const card = el("article", "coop-card");
+        const head = el("div", "coop-head");
+        head.appendChild(el("span", "coop-index mono", fmt.index));
+        head.appendChild(el("span", "coop-tag mono", fmt.tag));
+        card.appendChild(head);
+        card.appendChild(el("h3", "coop-title", fmt.title));
+        const ul = el("ul", "coop-list");
+        fmt.points.forEach((pt) => ul.appendChild(el("li", "", pt)));
+        card.appendChild(ul);
+        coopGrid.appendChild(card);
+      });
+    }
+    if (processStrip) {
+      processStrip.replaceChildren();
+      PROCESS_STEPS[currentLang].forEach(([num, label]) => {
+        const li = el("li", "process-step");
+        li.appendChild(el("span", "process-num mono", num));
+        li.appendChild(el("span", "process-text", label));
+        processStrip.appendChild(li);
+      });
+    }
+  }
+
+  function getBriefFormatLabel() {
+    const dict = I18N[currentLang];
+    if (currentBriefFormat === "retainer") return dict.chipRetainer;
+    if (currentBriefFormat === "project") return dict.chipProject;
+    return dict.chipFulltime;
+  }
+
+  function updateBriefLinks() {
+    if (!briefTgLink || !briefMailLink) return;
+    const dict = I18N[currentLang];
+    const fmtLabel = getBriefFormatLabel();
+    const note = (briefInput ? briefInput.value : "").trim();
+    const body = note
+      ? `${dict.briefPrefix} ${fmtLabel}\n\n${note}`
+      : `${dict.briefPrefix} ${fmtLabel}`;
+    const subject = `${dict.briefSubjectPrefix} ${fmtLabel}`;
+    briefTgLink.href = `https://t.me/SergeySergeevichBusiness?text=${encodeURIComponent(body)}`;
+    briefMailLink.href = `mailto:korzhakovsergeywork@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
   function applyLanguage(lang, persist) {
     currentLang = lang === "ru" ? "ru" : "en";
     if (persist) {
@@ -991,6 +1203,9 @@
     if (langSwitch) langSwitch.setAttribute("aria-label", dict.ariaLang);
     if (compareTabs) compareTabs.setAttribute("aria-label", dict.ariaCompareTabs);
     if (compareRange) compareRange.setAttribute("aria-label", dict.ariaCompareRange);
+    if (modalPrevBtn) modalPrevBtn.setAttribute("aria-label", dict.ariaPrevCase);
+    if (modalNextBtn) modalNextBtn.setAttribute("aria-label", dict.ariaNextCase);
+    if (briefInput) briefInput.placeholder = dict.briefPlaceholder;
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
@@ -998,8 +1213,6 @@
 
     heroCvBtn.href = dict.cvFile;
     heroCvBtn.download = dict.cvDownloadName;
-    footerCvLink.href = dict.cvFile;
-    footerCvLink.download = dict.cvDownloadName;
 
     syncHeroPlayLabel();
     renderWork();
@@ -1007,23 +1220,42 @@
     renderCompareStage();
     renderPipelines();
     renderTimeline();
+    renderCooperation();
+    updateBriefLinks();
     updateHeroTelemetry();
   }
 
-  function openModal({ title, src, metaRows }) {
-    lastFocusedEl = document.activeElement;
-    if (heroVideo) {
-      heroWasPlayingBeforeModal = !heroVideo.paused;
-      heroVideo.pause();
+  function openModal({ title, src, poster = "", isVertical = false, metaRows, caseIndex = -1, preserveFocus = false }) {
+    if (!preserveFocus) {
+      lastFocusedEl = document.activeElement;
+      if (heroVideo) {
+        heroWasPlayingBeforeModal = !heroVideo.paused;
+        heroVideo.pause();
+      }
     }
 
+    activeCaseIndex = caseIndex;
     modalTitle.textContent = title;
     modalVideo.pause();
+    if (poster) {
+      modalVideo.poster = poster;
+    } else {
+      modalVideo.removeAttribute("poster");
+    }
     modalVideo.src = src;
     modalVideo.currentTime = 0;
 
     const hasMeta = Boolean(metaRows && metaRows.length > 0);
     modalDialog.classList.toggle("is-showreel", !hasMeta);
+    modalDialog.classList.toggle("is-vertical", Boolean(hasMeta && isVertical));
+    if (modalNav) {
+      const showNav = caseIndex >= 0 && CASES.length > 1;
+      modalNav.hidden = !showNav;
+      if (showNav && modalCounter) {
+        modalCounter.textContent = `${caseIndex + 1} / ${CASES.length}`;
+      }
+    }
+
     modalMeta.replaceChildren();
     if (hasMeta) {
       modalMeta.hidden = false;
@@ -1040,17 +1272,22 @@
     videoModal.classList.add("is-open");
     videoModal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
-    closeModalBtn.focus();
+    if (!preserveFocus) closeModalBtn.focus();
     const p = modalVideo.play();
     if (p && typeof p.catch === "function") p.catch(() => {});
   }
 
-  function openCaseModal(item) {
+  function openCaseModal(item, preserveFocus = false) {
+    const idx = CASES.findIndex((c) => c.id === item.id);
     const copy = item[currentLang];
     const dict = I18N[currentLang];
     openModal({
       title: `${copy.title} (${item.format}, ${item.duration})`,
       src: item.full,
+      poster: item.poster || "",
+      isVertical: item.format === "9:16",
+      caseIndex: idx,
+      preserveFocus,
       metaRows: [
         [dict.metaTask, copy.task],
         [dict.metaPipeline, copy.pipeline],
@@ -1061,13 +1298,22 @@
     });
   }
 
+  function stepCaseModal(delta) {
+    if (activeCaseIndex < 0 || CASES.length < 2) return;
+    const nextIdx = (activeCaseIndex + delta + CASES.length) % CASES.length;
+    openCaseModal(CASES[nextIdx], true);
+  }
+
   function closeModal() {
     if (!videoModal.classList.contains("is-open")) return;
+    activeCaseIndex = -1;
     modalVideo.pause();
     modalVideo.removeAttribute("src");
+    modalVideo.removeAttribute("poster");
     modalVideo.load();
     videoModal.classList.remove("is-open");
-    modalDialog.classList.remove("is-showreel");
+    modalDialog.classList.remove("is-showreel", "is-vertical");
+    if (modalNav) modalNav.hidden = true;
     videoModal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
     if (heroVideo && heroWasPlayingBeforeModal && !prefersReducedMotion) {
@@ -1075,6 +1321,36 @@
     }
     if (lastFocusedEl && typeof lastFocusedEl.focus === "function") {
       lastFocusedEl.focus();
+    }
+  }
+
+  function copyWithFeedback(value, btn, defaultKey, copiedKey, liveKey) {
+    const flashCopied = () => {
+      if (btn._copyTimer) window.clearTimeout(btn._copyTimer);
+      btn.textContent = I18N[currentLang][copiedKey];
+      if (copyLiveStatus) copyLiveStatus.textContent = I18N[currentLang][liveKey];
+      btn._copyTimer = window.setTimeout(() => {
+        btn.textContent = I18N[currentLang][defaultKey];
+        btn._copyTimer = null;
+      }, 1800);
+    };
+    const fallbackCopy = () => {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = value;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) flashCopied();
+      } catch (_) {}
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(flashCopied).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
     }
   }
 
@@ -1086,6 +1362,7 @@
   if (compareRange) {
     const updateSlider = () => {
       compareStage.style.setProperty("--pos", `${compareRange.value}%`);
+      updateCompareTags(compareRange.value);
     };
     compareRange.addEventListener("input", updateSlider);
     compareRange.addEventListener("change", updateSlider);
@@ -1120,9 +1397,13 @@
     openModal({
       title: I18N[currentLang].showreelTitle,
       src: "assets/media/showreel.mp4",
-      metaRows: []
+      metaRows: [],
+      caseIndex: -1
     });
   });
+
+  if (modalPrevBtn) modalPrevBtn.addEventListener("click", () => stepCaseModal(-1));
+  if (modalNextBtn) modalNextBtn.addEventListener("click", () => stepCaseModal(1));
 
   closeModalBtn.addEventListener("click", closeModal);
   videoModal.addEventListener("click", (e) => {
@@ -1135,10 +1416,22 @@
       closeModal();
       return;
     }
+    if (e.key === "ArrowLeft" && activeCaseIndex >= 0 && document.activeElement !== modalVideo) {
+      e.preventDefault();
+      stepCaseModal(-1);
+      return;
+    }
+    if (e.key === "ArrowRight" && activeCaseIndex >= 0 && document.activeElement !== modalVideo) {
+      e.preventDefault();
+      stepCaseModal(1);
+      return;
+    }
     if (e.key === "Tab") {
-      const focusable = videoModal.querySelectorAll(
-        'button:not([disabled]), video[controls], a[href], [tabindex]:not([tabindex="-1"])'
-      );
+      const focusable = Array.from(
+        videoModal.querySelectorAll(
+          'button:not([disabled]), video[controls], a[href], [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter((node) => !node.closest("[hidden]") && node.offsetParent !== null);
       if (focusable.length === 0) return;
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
@@ -1152,33 +1445,33 @@
     }
   });
 
-  copyEmailBtn.addEventListener("click", () => {
-    const email = "korzhakovsergeywork@gmail.com";
-    const flashCopied = () => {
-      copyEmailBtn.textContent = I18N[currentLang].copiedEmail;
-      window.setTimeout(() => {
-        copyEmailBtn.textContent = I18N[currentLang].copyEmail;
-      }, 1800);
-    };
-    const fallbackCopy = () => {
-      try {
-        const ta = document.createElement("textarea");
-        ta.value = email;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        const ok = document.execCommand("copy");
-        document.body.removeChild(ta);
-        if (ok) flashCopied();
-      } catch (_) {}
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(email).then(flashCopied).catch(fallbackCopy);
-    } else {
-      fallbackCopy();
-    }
-  });
+  if (copyTgBtn) {
+    copyTgBtn.addEventListener("click", () => {
+      copyWithFeedback("@SergeySergeevichBusiness", copyTgBtn, "copyTg", "copiedTg", "copiedTgLive");
+    });
+  }
+
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener("click", () => {
+      copyWithFeedback("korzhakovsergeywork@gmail.com", copyEmailBtn, "copyEmail", "copiedEmail", "copiedEmailLive");
+    });
+  }
+
+  if (briefChips) {
+    briefChips.querySelectorAll(".brief-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        currentBriefFormat = chip.dataset.format || "fulltime";
+        briefChips.querySelectorAll(".brief-chip").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b === chip));
+        });
+        updateBriefLinks();
+      });
+    });
+  }
+
+  if (briefInput) {
+    briefInput.addEventListener("input", updateBriefLinks);
+  }
 
   applyLanguage(currentLang, false);
   if (heroVideo) {
