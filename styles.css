@@ -1696,12 +1696,10 @@ button {
     display: flex;
     align-items: center;
     gap: 18px;
-    padding: 8px 36px 8px var(--gutter);
+    padding: 8px var(--gutter);
     border-top: 1px solid var(--border-subtle);
     overflow-x: auto;
     scrollbar-width: none;
-    -webkit-mask-image: linear-gradient(to right, #000 84%, transparent 100%);
-    mask-image: linear-gradient(to right, #000 84%, transparent 100%);
   }
 
   .mobile-nav::-webkit-scrollbar {
@@ -1760,7 +1758,6 @@ button {
 
   .hero-shot-name {
     display: block;
-    grid-column: 1 / -1;
     font-size: 0.75rem;
     color: var(--text-secondary);
     overflow: hidden;

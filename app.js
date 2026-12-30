@@ -99,6 +99,10 @@
       metaStack: "Stack",
       metaTurnaround: "Turnaround",
       ariaNav: "Primary navigation",
+      ariaMobileNav: "Section shortcuts",
+      ariaBrand: "Sergey Korzhakov Home",
+      ariaProcess: "Production workflow steps",
+      ariaBriefChips: "Engagement format",
       ariaLang: "Language selector",
       ariaCompareTabs: "Before and after comparisons",
       ariaCompareRange: "Compare before and after",
@@ -207,6 +211,10 @@
       metaStack: "Стек",
       metaTurnaround: "Срок",
       ariaNav: "Основная навигация",
+      ariaMobileNav: "Разделы страницы",
+      ariaBrand: "Сергей Коржаков — наверх",
+      ariaProcess: "Этапы работы",
+      ariaBriefChips: "Формат сотрудничества",
       ariaLang: "Выбор языка",
       ariaCompareTabs: "Сравнение до и после",
       ariaCompareRange: "Ползунок сравнения до и после",
@@ -1200,6 +1208,12 @@
     });
 
     if (primaryNav) primaryNav.setAttribute("aria-label", dict.ariaNav);
+    const mobileNavEl = document.getElementById("mobileNav");
+    if (mobileNavEl) mobileNavEl.setAttribute("aria-label", dict.ariaMobileNav);
+    const brandLinkEl = document.getElementById("brandLink");
+    if (brandLinkEl) brandLinkEl.setAttribute("aria-label", dict.ariaBrand);
+    if (processStrip) processStrip.setAttribute("aria-label", dict.ariaProcess);
+    if (briefChips) briefChips.setAttribute("aria-label", dict.ariaBriefChips);
     if (langSwitch) langSwitch.setAttribute("aria-label", dict.ariaLang);
     if (compareTabs) compareTabs.setAttribute("aria-label", dict.ariaCompareTabs);
     if (compareRange) compareRange.setAttribute("aria-label", dict.ariaCompareRange);
@@ -1397,6 +1411,7 @@
     openModal({
       title: I18N[currentLang].showreelTitle,
       src: "assets/media/showreel.mp4",
+      poster: "assets/media/hero-poster.jpg",
       metaRows: [],
       caseIndex: -1
     });
